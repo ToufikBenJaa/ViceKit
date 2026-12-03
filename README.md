@@ -14,20 +14,21 @@ ViceKit is under active development, with new features and file format support b
 
 ### Currently available
 
-- RPF archive exploration, including nested archives, with over 575,000 known file names
+- RPF archive exploration, including nested archives, with over 586,000 known file names
 - Search across the opened archives
 - File extraction
 - Hexadecimal and text viewers
-- Metadata (`.zmt`) structure viewer
-- Texture viewer for texture dictionaries (`.ztd`), with DDS export
-- Interactive 3D model viewer for models (`.zdr`), fragments (`.zft`) and model dictionaries (`.zdd`)
-- Material inspection: the shaders each mesh uses and the textures they reference
+- Metadata viewer (`.zmt`, `.zmap`, `.ztyp` and other metadata): readable values with over 30,000 known names, search, JSON export and links to the files they name
+- Texture viewer for texture dictionaries (`.ztd`) and the streamed texture packages (`ttdb`), with DDS export
+- Interactive 3D model viewer for models (`.zdr`), fragments (`.zft`) and model dictionaries (`.zdd`), with their textures
+- Material inspection: the shaders each mesh uses, the textures they reference and where each texture was found
 - Model export to glTF (`.glb`) and OBJ, and PNG screenshots
+- Video information for the game's Bink 2 videos, with extraction
 
 ### Planned
 
-- Textures applied on 3D models
-- Streamed textures (`ttdb` packages)
+- Transparency, paint colours and the other material maps on 3D models
+- Browsing the streamed texture packages on their own
 - Assembled characters
 - Search across all archives without opening them first
 - Additional file format support
@@ -52,11 +53,25 @@ ViceKit is under active development, with new features and file format support b
   <img src="assets/model_view_vc_bears.png" alt="Every drawable of a model dictionary, shaded by face normals" width="49%"/>
 </p>
 
+**See models with their textures**, found the way the game finds them.
+
+<p align="center">
+  <img src="assets/model_view_alien_stuff.png" alt="A ringed planet prop and a meteorite prop shown with their textures" width="900"/>
+</p>
+
 **View textures** with their mip levels and colour channels, and save them as DDS.
 
 <p align="center">
-  <img src="assets/texture_view_face.png" alt="A character texture" width="49%"/>
-  <img src="assets/texture_view_snow_normal.png" alt="A normal map" width="49%"/>
+  <img src="assets/texture_view_face.png" alt="A character texture" width="32%"/>
+  <img src="assets/texture_view_snow_normal.png" alt="A normal map" width="32%"/>
+  <img src="assets/texture_view_heightmap.png" alt="A terrain heightmap of the map" width="32%"/>
+</p>
+
+**Read metadata files** as named values: search them, export them to JSON, and click a file name to open that file.
+
+<p align="center">
+  <img src="assets/metadata_view_cmaptypes.png" alt="The archetypes of a map type file, with links to the models they name" width="49%"/>
+  <img src="assets/metadata_view_gameconfig.png" alt="The game configuration's pool sizes, with the details pane" width="49%"/>
 </p>
 
 ## Platform support
